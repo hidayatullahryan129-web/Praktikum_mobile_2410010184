@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'views/matakuliah_view.dart';
+import 'views/homescreen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -14,7 +14,10 @@ class MyApp extends StatelessWidget {
     return GetMaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'App Akademik',
-      home: const MatakuliahView(),
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
+      ),
+      home:HomeScreen(),
     );
   }
 }
